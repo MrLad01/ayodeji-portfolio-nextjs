@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     template: "%s · Ayodeji Lad-Durojaiye",
   },
   description:
-    "Frontend and Web3 developer in Lagos, Nigeria. React, Next.js, TypeScript and Solana. Open to remote roles.",
+    "Frontend and Web3 developer in West Africa. React, Next.js, TypeScript and Solana. Open to remote roles.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Ayodeji Lad-Durojaiye",
-    description: "Frontend and Web3 developer in Lagos, Nigeria.",
+    description: "Frontend and Web3 developer in West Africa.",
     type: "website",
   },
 };
